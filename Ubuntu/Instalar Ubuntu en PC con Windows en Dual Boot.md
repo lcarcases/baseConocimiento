@@ -1,4 +1,4 @@
-
+no
 **Pre-requisitos:**
 
 - Memoria USB de mínimo 8 GB
@@ -104,19 +104,21 @@ Una vez hecho lo anterior podemos ver el espacio en disco ya libre
 
   7.1-) Accedemos al Bios e indicamos que inicie desde la USB
 
-       ![[USB Boot.png]]
-      
+![[usbBoot.png]]
+
+
   7.2-) Una vez nos aparezca la Guía de instalación, seleccionamos instalar Ubuntu:
 
       ![[installUbuntu.png]]
 
    7.3-) Seleccionamos el idioma que queremos para nuestro teclado, yo seleccioné English y posteriormente instalé el español para tener acceso a los caracteres del español.
 
-    ![[Pasted image 20230507090132.png]]
+       ![[keyboardLanguage.png]]
+
 
 7.4-) Nos conectamos a nuestra WI-FI
 
-    ![[Pasted image 20230507090239.png]]
+    ![[wifiConfiguration.png]]
 
 7.5-) En *Installation Type* seleccionamos *Somenthing else* para que nos muestre la pantalla donde podemos configurar el espacio de disco duro que queremos para nuestro sistema operativo y cuanto para la memoria *SWAP*
 

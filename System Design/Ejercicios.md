@@ -1,0 +1,2 @@
+-- Comunicar dos microservicios (golang y java) mediante gRPC
+-- Write and Read database (Eventual Consistence): Escribir en una BD transaccional (Postgres) y luego mediante un message broker (Kafka) impactar esa info en una BD de lectura (Mongo)
